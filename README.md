@@ -30,6 +30,11 @@ I care about systems that hold up past the demo: deterministic evaluation, stric
 
 ### Featured Open-Source Engineering
 
+#### [VektorSpace](https://github.com/vidunsunmeth/vektorspace) — [Live Multiplayer 3D Studio ↗](https://vektorspace-studio-production.up.railway.app)
+Browser-native 3D spatial force-field & **131,072-particle** GPU compute studio with real-time binary CRDT multiplayer sync.
+- Simulates divergence-free **3D Curl Noise (`∇ × Ψ`)** and multi-attractor plasma physics at **60fps** directly in GPU VRAM via **WebGPU WGSL `@compute` shaders** (with automatic **WebGL2** hardware fallback).
+- Synchronizes concurrent 3D sculpting and live spatial cursor beacons over a custom **`DataView` binary wire protocol** (>50% bandwidth savings over JSON) backed by a **Hybrid Logical Clock (HLC) field-level CRDT**, stateless **HMAC-SHA256 capability RBAC**, and **120+ `fast-check` adversarial partition fuzz tests**.
+
 #### [CodeGraph-MCP](https://github.com/vidunsunmeth/codegraph-mcp) — [Live Interactive Studio ↗](https://codegraph-studio-production.up.railway.app)
 Local-first AST codebase intelligence engine, 5-tool MCP server, and 60fps force-directed dependency graph studio.
 - Parses TypeScript/JS/Python/Go/Rust repositories into a directed call/import/inheritance graph in **SQLite WAL + FTS5** with **<5ms SHA-256 Merkle incremental checks**.
